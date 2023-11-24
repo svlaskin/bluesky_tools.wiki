@@ -36,6 +36,9 @@ The will look as follows:
 
 ![image](https://github.com/svlaskin/bluesky_tools/assets/36501119/457235f8-a3c6-46be-8859-882622f42d9c)
 ![image](https://github.com/svlaskin/bluesky_tools/assets/36501119/0f62f3b5-c567-401b-83ab-933849451750)
+![image](https://github.com/svlaskin/bluesky_tools/assets/36501119/c12eaeb0-a7c2-4747-93a2-f17000a80490)
+
+To implement this in a plugin yourself, and use the Overpass API within BlueSky to import hospital locations and addresses for parcel delivery, refer to the Jupyter notebook for EnvImport that explains the data structure
 
 
 
