@@ -7,7 +7,7 @@ Firstly, open a BlueSky GUI window. In the stack console, import the GEOFENCE pl
 
 Now, we need to decide on what out cutoff height for buildings is - let us take 50 meters. Our city is Amsterdam. Now, type the following:
 The stack command to call EnvImport and import geofences is structured like 
-`IMPORTGEOFENCES cutoff_height, city_bounds`
+`IMPORTGEOFENCES cutoff_height, city_bounds` where city_bounds is either the city name or a bounding box in the form Lat_min Lon_min Lat_max Lon_max.
 
 so we type
 
@@ -34,5 +34,9 @@ whereas in the BlueSky stack, the output looks like
 `Created geofence GEOF41`
 
 `...`
+
+Now, type `drawgeofence` into stack to visualize the geofences that have been loaded.
+The will look as follows:
+
 
 
