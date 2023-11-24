@@ -23,7 +23,7 @@ In out Python console, we should see the following:
 `<Response [200]>`\
 `52.2781742`\
 `50.0`\
-`('52.2781742', '4.7287563', '52.4310638', '5.0791622'`\
+`('52.2781742', '4.7287563', '52.4310638', '5.0791622'`
 
 whereas in the BlueSky stack, the output looks like 
 
